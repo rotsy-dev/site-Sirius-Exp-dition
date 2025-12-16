@@ -1,0 +1,41 @@
+WordPress Core
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/xmlrpc.php
+/readme.html
+/license.txt
+ 
+# Configuration sensible
+wp-config.php
+.htaccess
+.env
+ 
+# Uploads et médias
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+ 
+# Sauvegardes (IMPORTANT !)
+wp-content/ai1wm-backups/
+wp-content/updraft/
+*.wpress
+*.sql
+*.sql.gz
+*.zip
+ 
+# Cache et logs
+*.log
+wp-content/w3tc-config/
+wp-content/cache/
+ 
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+ 
+# Node
+node_modules/
+ 
+# VS Code
+.vscode/
